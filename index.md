@@ -29,7 +29,7 @@ By the way, `3F` is the hexadecimal representation for the question mark symbol 
 
 <div class="link-grid">
   <a class="link-btn" href="https://www.linkedin.com/in/kyle-stephens-phd/" target="_blank" rel="noopener">LinkedIn</a> |
-  <a class="link-btn" href="https://github.com/kdstephens/" target="_blank" rel="noopener">GitHub</a> |
+  <a class="link-btn" href="https://github.com/kyle3f/" target="_blank" rel="noopener">GitHub</a> |
   <a class="link-btn" href="https://scholar.google.com/citations?hl=en&user=Ag6x3CkAAAAJ&view_op=list_works" target="_blank" rel="noopener">Google Scholar</a> |
   <a class="link-btn" href="https://www.discogs.com/artist/2729361-Kyle-Stephens" target="_blank" rel="noopener">Discogs</a>
 </div>
