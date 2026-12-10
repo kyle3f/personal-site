@@ -6,7 +6,7 @@ description: Title says it all really
 tags: perception, psychology, journal
 ---
 
-In 2014 I fell into a job where a primary responsibility was to make butts look good in jeans. 
+In 2015 I got a job with a responsibility I didn't anticipate: Make butts look good in jeans.
 
 To see what I mean by this, look at following photo. This is a single pair of jeans constructed differently on one side vs. the other.
 
