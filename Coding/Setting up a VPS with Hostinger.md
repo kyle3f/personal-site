@@ -75,7 +75,7 @@ cat ~/.ssh/id_ed25519.pub
 > [!warning]- Public vs. private keys
 > The public key is the one I share with servers, GitHub, etc. The private key stays on my laptop. I should never copy the private key to the VPS.
 
-> [!note] - Managing SSH keys
+> [!note]- Managing SSH keys
 > In my case, I actually have separate SSH keys for connecting to my personal VPS vs. my work-related servers (e.g., `id_ed25519_personal.pub` vs `id_ed25519_hypeddit.pub`). This is for security purposes; if my VPS private key is compromised, someone can't use that key to access my work-related servers.
 
 Hostinger has an option to add an SSH key when setting up the VPS. Just paste the contents of the public key there.
