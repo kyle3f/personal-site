@@ -419,7 +419,6 @@ If it's a private repository, I can set up a GitHub Deploy Key using the same ap
 
 This has the advantage that I can make changes locally, push them to GitHub, and then pull the changes onto the VPS.
 
-LEFT OFF HERE
 
 ### Option 2: Use rsync
 
