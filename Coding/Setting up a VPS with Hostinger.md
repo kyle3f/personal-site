@@ -49,7 +49,7 @@ Once the VPS is provisioned, I should be able to see its public IP address in th
 
 I want to be able to access the VPS from a terminal on my laptop using Secure Shell (SSH).
 
-### 1. Create an SSH key (optional)
+### 1. Create an SSH key
 
 If I don't already have an SSH key on my laptop, I can create one:
 
